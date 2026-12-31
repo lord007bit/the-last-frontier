@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@theme{--color-ink:#0b1013;--color-ice:#dfe8ec;--color-flare:#ff5a36;--color-dim:#8fa0a8;--font-head:'Sofia Sans Extra Condensed',sans-serif;--font-text:'Newsreader Variable',serif}
+html,body,#root{height:100%;margin:0;overflow:hidden;background:#0b1013;color:#dfe8ec;font-family:var(--font-text)}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+button{cursor:pointer}button:focus-visible{outline:2px solid #ff5a36}
+.sh{text-shadow:0 1px 6px #000b}
